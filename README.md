@@ -24,7 +24,7 @@
 | **[Gram-Stain Bacteria Classification](https://github.com/angelica-gregorio/CNN-BacteriaID)** | Image segmentation + CNN pipeline achieving 95.92% accuracy across 33 bacterial classes | OpenCV, YOLO11, EfficientNetV2-B2 |
 | **[Handwritten Math Recognition & Solver](https://github.com/angelica-gregorio/CNN-Math)** | CV-based symbol segmentation and CNN classification with spatial parsing to solve equations | OpenCV, CNN, SymPy |
 | **BEAT-BIT** | Wearable heart/activity monitor with on-device TinyML classification (89.3% accuracy, 68ms latency) | ESP32-C3, MAX30102, Edge Impulse |
-| **ICT & Human Capital Analysis** | Ordered logit regression on a 684K-row PSA dataset linking education & connectivity to income | Python, Statistical Modeling |
+| **[ICT & Human Capital Analysis](https://github.com/angelica-gregorio/ICT-HumanCapital)** | Ordered logit regression on a 684K-row PSA dataset linking education & connectivity to income | Python, Statistical Modeling |
 | **DLSU Thesis Portal** | Full-stack web app for managing thesis groups and defense scheduling | SQL, PHP, JavaScript, HTML/CSS |
 | **Project MAIS** | Automated irrigation system with a real-time MATLAB monitoring dashboard | MATLAB, Arduino |
 | **Project K-NECTIVITY** | Network vulnerability mapping using Kosaraju's algorithm for SCC detection | Java |
