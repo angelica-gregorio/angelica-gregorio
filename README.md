@@ -24,11 +24,11 @@
 
 ### 🌟 Portfolio Highlights
 
-**🛡️ PHish Net** · *Scam and phishing checker for Filipino texts and chats*<br>
+**🛡️ PHish Net** · *Scam and phishing checker for Filipino texts and chats* · 🚧 in progress<br>
 Paste a suspicious SMS, Messenger or Viber message and get a plain-language verdict, the exact red-flag phrases behind it, a link check that never opens the link, and where to report it. The classifier is trained on 3,780 real Philippine SMS (**test F1 0.970, ROC-AUC 0.998**) and runs fully on the phone, with personal details masked before anything is checked.<br>
 `scikit-learn` `TypeScript` `Expo / React Native` `FastAPI` · *repo going public soon*
 
-**📚 [DLSU Handbook Assistant](https://github.com/angelica-gregorio/dlsu-handbook-rag)** · *Retrieval-augmented Q&A over the DLSU student handbook*<br>
+**📚 [DLSU Handbook Assistant](https://github.com/angelica-gregorio/dlsu-handbook-rag)** · *Retrieval-augmented Q&A over the DLSU student handbook* · 🚧 in progress<br>
 Answers student questions (attendance, grading, leaves, discipline) from the handbook text with section and page citations, and says so when the handbook doesn't cover it. Hybrid retrieval (dense + BM25 with reciprocal rank fusion), a cross-encoder reranker, and an evaluation set to measure which design choices actually help.<br>
 `RAG` `bge embeddings` `Chroma` `BM25` `FastAPI` `Streamlit`
 
