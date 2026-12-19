@@ -15,58 +15,90 @@
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-🎓 **BS Computer Engineering**, Minor in Data Science<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;De La Salle University - Manila
+**Education**<br>
+BS Computer Engineering, Minor in Data Science<br>
+De La Salle University - Manila
 
-🧪 **DOST-SEI Undergraduate Scholar** (R.A. 7687)<br>
-📜 **Consistent Dean's Lister**
+**Scholarship & Honors**<br>
+DOST-SEI Undergraduate Scholar (R.A. 7687)<br>
+Consistent Dean's Lister
 
-🛠️ **President**, DLSU Association of Computer Engineering Students (ACCESS), AY 2025-2026
+**Leadership**<br>
+President, DLSU Association of Computer Engineering Students (ACCESS), AY 2025-2026
 
 </td>
 <td width="50%" valign="top">
 
-**💡 Interests**
-
+**Interests**<br>
 `Machine Learning` `Embedded Systems` `Image Processing` `Data Science`
 
-**🏅 Achievements**
-
-🥈 Silver Medalist, Internet of Things Expert, WorldSkills NCR 2026<br>
-🏆 Champion (2024), Robothon Competition (ICpEP – NCR)<br>
-🏆 1st Runner-Up (2025), Robothon Competition (ICpEP – NCR)
+**Achievements**<br>
+Silver Medalist, Internet of Things Expert, WorldSkills NCR 2026<br>
+Champion (2024), Robothon Competition (ICpEP – NCR)<br>
+1st Runner-Up (2025), Robothon Competition (ICpEP – NCR)
 
 </td>
 </tr>
 </table>
 
 > [!NOTE]
-> **🔬 Currently building ECHO**: an edge-based, offline, speaker-adaptive AAC system for dysarthric speech, using few-shot learning (E-Branchformer + Prototypical Networks) on a Raspberry Pi 5.
+> **Currently building ECHO**: an edge-based, offline, speaker-adaptive AAC system for dysarthric speech, using few-shot learning (E-Branchformer + Prototypical Networks) on a Raspberry Pi 5.
 
 ---
 
-## 🔧 Projects
+## Projects
+
+### [Gram-Stain Bacteria Classification](https://github.com/angelica-gregorio/CNN-BacteriaID)
+
+<img src="assets/bacteria.png" alt="Gram-stain micrograph, its segmentation mask, and the detected region passed to the classifier" width="100%">
+
+Image segmentation + CNN pipeline achieving **95.92% accuracy** across 33 bacterial classes. Shown: a Gram-stain micrograph, the cleaned segmentation mask, and the region cropped for classification.<br>
+`OpenCV` `YOLO11` `EfficientNetV2-B2`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Handwritten Math Recognition & Solver](https://github.com/angelica-gregorio/CNN-Math)
+
+<img src="assets/math.png" alt="Handwritten equation 5x^2 + 2 = 0 with each character segmented into a bounding box" width="100%">
+
+CV-based symbol segmentation and CNN classification with spatial parsing to solve equations. Shown: the segmentation stage boxing each handwritten character, including the superscript.<br>
+`OpenCV` `CNN` `SymPy`
+
+</td>
+<td width="50%" valign="top">
+
+### [ICT & Human Capital Analysis](https://github.com/angelica-gregorio/ICT-HumanCapital)
+
+<img src="assets/ict.png" alt="Box plot of log household income by the member's educational attainment" width="100%">
+
+Ordered logit regression on a **684K-row PSA dataset** linking education & connectivity to income. Shown: household income by educational attainment.<br>
+`Python` `Statistical Modeling`
+
+</td>
+</tr>
+</table>
+
+### More Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| 🗣️ **ECHO** | Offline AAC system adapting to individual dysarthric speakers via few-shot learning | Raspberry Pi 5, E-Branchformer, Prototypical Networks |
-| 🦠 **[Gram-Stain Bacteria Classification](https://github.com/angelica-gregorio/CNN-BacteriaID)** | Image segmentation + CNN pipeline achieving **95.92% accuracy** across 33 bacterial classes | OpenCV, YOLO11, EfficientNetV2-B2 |
-| ➗ **[Handwritten Math Recognition & Solver](https://github.com/angelica-gregorio/CNN-Math)** | CV-based symbol segmentation and CNN classification with spatial parsing to solve equations | OpenCV, CNN, SymPy |
-| ❤️ **BEAT-BIT** | Wearable heart/activity monitor with on-device TinyML classification (**89.3% accuracy, 68ms latency**) | ESP32-C3, MAX30102, Edge Impulse |
-| 📊 **[ICT & Human Capital Analysis](https://github.com/angelica-gregorio/ICT-HumanCapital)** | Ordered logit regression on a **684K-row PSA dataset** linking education & connectivity to income | Python, Statistical Modeling |
-| 🎓 **DLSU Thesis Portal** | Full-stack web app for managing thesis groups and defense scheduling | SQL, PHP, JavaScript, HTML/CSS |
-| 🌱 **Project MAIS** | Automated irrigation system with a real-time MATLAB monitoring dashboard | MATLAB, Arduino |
-| 🕸️ **Project K-NECTIVITY** | Network vulnerability mapping using Kosaraju's algorithm for SCC detection | Java |
+| **ECHO** | Offline AAC system adapting to individual dysarthric speakers via few-shot learning | Raspberry Pi 5, E-Branchformer, Prototypical Networks |
+| **BEAT-BIT** | Wearable heart/activity monitor with on-device TinyML classification (**89.3% accuracy, 68ms latency**) | ESP32-C3, MAX30102, Edge Impulse |
+| **DLSU Thesis Portal** | Full-stack web app for managing thesis groups and defense scheduling | SQL, PHP, JavaScript, HTML/CSS |
+| **Project MAIS** | Automated irrigation system with a real-time MATLAB monitoring dashboard | MATLAB, Arduino |
+| **Project K-NECTIVITY** | Network vulnerability mapping using Kosaraju's algorithm for SCC detection | Java |
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -113,6 +145,6 @@
 ---
 
 <p align="center">
-  <b>📫 Let's connect!</b> I'm open to AI/ML engineering and data science opportunities.<br>
+  <b>Let's connect!</b> I'm open to AI/ML engineering and data science opportunities.<br>
   Reach me on <a href="https://linkedin.com/in/angelica-gregorio">LinkedIn</a> or by <a href="mailto:angelica.g.gregorio@gmail.com">email</a>.
 </p>
