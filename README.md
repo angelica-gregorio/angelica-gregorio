@@ -1,8 +1,8 @@
-# Hi, I'm Angelica
+<p align="center">
+  <img src="assets/banner.svg" alt="Angelica Gregorio: Computer Engineering at De La Salle University. Machine Learning, Embedded Systems, Image Processing, Data Science." width="100%">
+</p>
 
-Computer Engineering student at De La Salle University - Manila, working on machine learning, computer vision and embedded systems.
-
-<p>
+<p align="center">
   <a href="https://linkedin.com/in/angelica-gregorio"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:angelica.g.gregorio@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Las_Piñas_City,_PH-0E6B43?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Las Piñas City, Philippines">
