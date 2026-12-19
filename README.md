@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Angelica Gregorio: Computer Engineering at De La Salle University. Machine Learning, Data Science, Edge AI, Remote Sensing." width="100%">
+  <img src="assets/banner.svg" alt="Angelica Gregorio: Computer Engineering at De La Salle University. Machine Learning, Data Science, Edge AI." width="100%">
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 **💡 Interests**
 
-`Machine Learning` `Embedded Systems` `Image Processing` `Data Science` `Remote Sensing & Space Tech`
+`Machine Learning` `Embedded Systems` `Image Processing` `Data Science`
 
 **🏅 Achievements**
 
@@ -83,7 +83,6 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
 ![Edge Impulse](https://img.shields.io/badge/TinyML_%2F_Edge_Impulse-3B47C2?style=for-the-badge)
-![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 **LLMs & Retrieval**<br>
 ![RAG](https://img.shields.io/badge/RAG-0E6B43?style=for-the-badge)
