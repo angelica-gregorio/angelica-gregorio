@@ -1,16 +1,12 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Angelica Gregorio: Computer Engineering at De La Salle University. Machine Learning, Data Science, Edge AI." width="100%">
-</p>
+# Hi, I'm Angelica
 
-<p align="center">
+Computer Engineering student at De La Salle University - Manila, working on machine learning, computer vision and embedded systems.
+
+<p>
   <a href="https://linkedin.com/in/angelica-gregorio"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:angelica.g.gregorio@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Las_Piñas_City,_PH-0E6B43?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Las Piñas City, Philippines">
   <img src="https://img.shields.io/badge/Open_to-AI%2FML_%26_Data_Science_roles-1F9A63?style=for-the-badge" alt="Open to AI/ML and Data Science roles">
-</p>
-
-<p align="center">
-  <b>I build machine learning systems that work in the real world: on the edge, offline, and on Philippine data.</b>
 </p>
 
 ---
