@@ -89,15 +89,67 @@ Ordered logit regression on a **684K-row PSA dataset** linking education & conne
 WordPress site rebuilt to run on Cloudflare Workers, with a custom admin for posts, events, media and user roles. Includes an [FAQ chatbot](https://github.com/angelica-gregorio/chatbot-ieee) for typed and spoken questions, which uses an E-Branchformer model for speech recognition. Shown: the News page on a computer and the home page on a phone.<br>
 `TypeScript` `Hono` `Cloudflare Workers` `Cloudflare D1`
 
-### More Projects
+### DLSU Thesis Portal
 
-| Project | Description | Stack |
-|---|---|---|
-| **ECHO** | Offline AAC system adapting to individual dysarthric speakers via few-shot learning | Raspberry Pi 5, E-Branchformer, Prototypical Networks |
-| **BEAT-BIT** | Wearable heart/activity monitor with on-device TinyML classification (**89.3% accuracy, 68ms latency**) | ESP32-C3, MAX30102, Edge Impulse |
-| **DLSU Thesis Portal** | Full-stack web app for managing thesis groups and defense scheduling | SQL, PHP, JavaScript, HTML/CSS |
-| **Project MAIS** | Automated irrigation system with a real-time MATLAB monitoring dashboard | MATLAB, Arduino |
-| **Project K-NECTIVITY** | Network vulnerability mapping using Kosaraju's algorithm for SCC detection | Java |
+<img src="assets/thesis-portal.jpg" alt="Landing page of the DECE Thesis Portal with a login button" width="100%">
+
+Full-stack web app for managing thesis groups and defense scheduling, built with three teammates. Shown: the landing page.<br>
+`PHP` `SQL` `JavaScript` `HTML/CSS`
+
+---
+
+## Team Contributions
+
+Repositories owned by organizations and classmates that I have contributed code to.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [LEAP 2026 Event Site](https://github.com/accessdlsu/dlsucso-leap2026)
+
+<img src="assets/leap.jpg" alt="LEAP 2026 home page with the event logo over a night landscape of green hills" width="100%">
+
+Event website for the DLSU Council of Student Organizations. I worked on the home and classes pages, subtheme filtering, saved classes, and deployment setup. Shown: the home page.<br>
+`Astro` `React` `Cloudflare`
+
+</td>
+<td width="50%" valign="top">
+
+### [ACCESS Website](https://github.com/accessdlsu/website)
+
+<img src="assets/access.jpg" alt="ACCESS home page welcoming visitors to the Association of Computer Engineering Students" width="100%">
+
+Website of the Association of Computer Engineering Students. I worked on the academic resources page, link shortener, and archives page. Shown: the home page.<br>
+`Next.js` `React` `Tailwind CSS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Coral Bleaching Classification](https://github.com/areslou/cpecog2-coral-bleaching)
+
+<img src="assets/coral.jpg" alt="Six coral photos with red heatmaps over the areas the model focused on; bleached corals on top, healthy below" width="100%">
+
+Group project classifying healthy and bleached corals, with a macro F1 of 0.827 on held-out photos (Run 5). I worked on training experiments, evaluation, and the demo. Shown: Grad-CAM heatmaps from an earlier run on six correctly classified photos, bleached on top and healthy below.<br>
+`YOLOv8` `Grad-CAM` `Gradio`
+
+</td>
+<td width="50%" valign="top">
+
+### [Maternal Health Inequalities Dashboard](https://github.com/Crindo18/DATA101_S15_Group4)
+
+<img src="assets/maternal.jpg" alt="Dashboard with a box plot of age at first birth by wealth and stacked bars of education by wealth" width="100%">
+
+Group dashboard on early pregnancy in the Philippines using the 2022 National Demographic and Health Survey. I was the Visualization Lead. Shown: age at first birth and education by household wealth.<br>
+`Python` `Plotly Dash` `Pandas`
+
+</td>
+</tr>
+</table>
+
+Also: [Grocery Store](https://github.com/moymawang/grocerystore), a terminal shopping and checkout program written in Python with classmates.
 
 ---
 
