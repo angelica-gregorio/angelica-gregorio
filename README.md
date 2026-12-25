@@ -82,6 +82,13 @@ Ordered logit regression on a **684K-row PSA dataset** linking education & conne
 </tr>
 </table>
 
+### [IEEE IES-IPS Philippine Chapter Website](https://ieee-ies-ips-site.angelica-gregorio.workers.dev)
+
+<img src="assets/ieee.jpg" alt="News page of the chapter website on a computer screen, beside its home page on a phone" width="100%">
+
+WordPress site rebuilt to run on Cloudflare Workers, with a custom admin for posts, events, media and user roles. Includes an [FAQ chatbot](https://github.com/angelica-gregorio/chatbot-ieee) for typed and spoken questions, which uses an E-Branchformer model for speech recognition. Shown: the News page on a computer and the home page on a phone.<br>
+`TypeScript` `Hono` `Cloudflare Workers` `Cloudflare D1`
+
 ### More Projects
 
 | Project | Description | Stack |
